@@ -46,6 +46,9 @@
   font-size: 30px;
   font-weight: bold;
 }
+.data {
+  page-break-before: always;
+}
 .table {
   margin-top: 10px;
   display: block;
@@ -71,6 +74,7 @@
   height: 426px;
   margin: auto;
   margin-bottom: 25px;
+  display: none;
 }
 .philosof {
   background-image: url("philosof.jpg");
